@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Delicious Bites Restaurant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="style.css">
+  
+  
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">Delicious Bites</div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div>
+      <h1>Welcome to Delicious Bites</h1>
+      <p>Experience the taste of fresh, authentic cuisine</p>
+      <div class="hero-buttons">
+        <button class="btn btn-primary" onclick="openBooking()">Book a Table</button>
+        <button class="btn btn-outline" onclick="viewMenu()">View Menu</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Delicious Bites is a modern restaurant offering high-quality dishes made
+      with fresh ingredients. Our mission is to deliver unforgettable dining
+      experiences in a warm and friendly environment.
+    </p>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p>📍 123 Food Street, New York</p>
+      <p>📞 +1 234 567 890</p>
+      <p>📧 contact@deliciousbites.com</p>
+    </div>
+  </section>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal" id="bookingModal">
+    <div class="modal-content">
+      <h3>Book a Table</h3>
+      <input type="text" placeholder="Your Name" />
+      <input type="date" />
+      <input type="time" />
+      <button class="btn btn-primary" onclick="submitBooking()">Confirm</button>
+      <button class="btn close-btn" onclick="closeBooking()">Close</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Delicious Bites Restaurant. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
